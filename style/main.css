@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-primario:#5B7553;
+    --color-secundario:#2B2B2B;
+    --color-fondo:#FAF8F5;
+
+    --font-principal: 'Montserrat', sans-serif;
+    --font-secundaria: 'Inter', sans-serif;
+}
+
+main{
+    background-color: var(--color-fondo);
+}
+
+/*Footer*/
+.bg-footer{
+    background-color: var(--color-secundario);
+    color: white;
+}
+footer .nav-link{
+    color: white;
+}
+footer .nav-link:hover{
+    color: white;
+    text-decoration: underline;
+}
+
+/*Barra de navegación*/
+.bg-navbar{
+    background-color: var(--color-secundario);
+}
+
+/*Estilos personalizados de textos*/
+.body-text-style{
+    font-family: var(--font-secundaria);
+    color: var(--color-secundario);
+    font-size: 1.2rem;
+    font-weight: normal;
+}
+.heading-text-style{
+    font-family: var(--font-principal);
+    color: var(--color-primario);
+    font-weight: bold;
+    font-size: 4rem;
+}
+.carrousel-text-style{
+    font-family: var(--font-secundaria);
+    color: white;
+    font-size: 3.5rem;
+    font-style: italic;
+    font-weight: lighter;
+}
+.carrousel-heading-style{
+    font-family: var(--font-principal);
+    color: white;
+    font-weight: bold;
+    font-size: 5rem;
+}
+.card-text-style{
+    font-family: var(--font-secundaria);
+    color: white;
+    font-size: 0.9rem;
+    font-weight: lighter;
+}
+.card-heading-style{
+    font-family: var(--font-secundaria);
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.accordion-question-style{
+    font-family: var(--font-principal);
+    font-weight: bold;
+}
+.accordion-answer-style{
+    font-family: var(--font-secundaria);
+    color: var(--color-secundario);
+    font-size: 1rem;
+}
+.galery-text-style{
+    font-family: var(--font-secundaria);
+    color: white;
+    font-size: 1rem;
+    font-style: italic;
+    font-weight: lighter;
+}
+.galery-heading-style{
+    font-family: var(--font-secundaria);
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.form-heading-style{
+    font-family: var(--font-principal);
+    color: var(--color-primario);
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+/*-------- ESTILOS PÁGINA INICIO ---------*/
+/*Texto carrusel*/
+a.icon-link {
+    color: white; 
+    text-decoration: underline; 
+    text-decoration-color: white; 
+}
+
+a.icon-link:hover {
+    text-decoration-color: white;
+}
+
+.icon-size{
+    width: 1.5em;
+    height: 1.5em;
+}
+.text-bold{
+    font-weight: bold;
+}
+/*Tarjetas*/
+.bg-card-body{
+    background-color: var(--color-primario);
+}
+
+.card-fixed{
+    width: 210px;
+    height: 360px;
+}
+
+.card-fixed .card-img-top{
+    height: 150px;
+    object-fit: cover;
+}
+
+.card{
+    transition: transform 0.3s ease-in-out;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+/*Accordion*/
+.accordion-button {
+  background-color: white;
+}
+
+.accordion-button:not(.collapsed),
+.accordion-button:focus {
+  background-color: var(--color-primario);
+  color: white;
+  box-shadow: none;
+}
+.accordion-button:focus-visible {
+  box-shadow: none;
+}
+
+/*----------- ESTILOS PÁGINA GALERÍA ----------*/
+/*Galería portafolio*/
+.img-wrapper{
+    position: relative;
+    width: 300px;
+    height: 200px;
+    margin: 0 auto;
+}
+.img-size{
+    width: 300px;
+    height: 200px;
+}
+.img-overlay {
+    position: absolute;
+    inset: 0; 
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: left;
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+}
+.img-text{
+    padding: 40px;
+}
+.img-wrapper:hover .img-overlay {
+    opacity: 0;
+}
+
+/*---------- ESTILOS PÁGINA CONTACTO ----------*/
+/*Imagen de encabezado contacto*/
+.header-image-contacto{
+    height: 500px;
+    object-fit: cover;
+}
+
+/*Formulario de contacto*/
+.bg-form{
+    background-color: white;
+}
+.form-control{
+    font-family: var(--font-secundaria);
+}
+.form-control:focus{
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 0.2rem rgba(91, 117, 83, 0.25);
+}
+.btn-color{
+    background-color: var(--color-primario);
+    color: white;
+}
+.btn-color:hover{
+    background-color: var(--color-primario);
+    color: white;
+    opacity: 0.8;
+}
+.btn-border-color{
+    border-color: var(--color-primario);
+    color: var(--color-primario);
+}
+.btn-border-color:hover{
+    background-color: var(--color-primario);
+    color: white;
+    opacity: 0.8;
+}
+/*Mapa*/
+#map { 
+    height: 100%; 
+    width: 100%;
+    min-height: 450px;
+}
+ /*--------- ESTILOS PÁGINA AVISO LEGAL ----------*/
+.li-legal{
+    list-style: none;
+}
